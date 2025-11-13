@@ -1,0 +1,38 @@
+/* @import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+@import "tailwindcss/components"; */
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+
+
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  40% {
+    width: 100%;
+  }
+  60% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+.animate-typing {
+  overflow: hidden;
+  display: inline-block;
+  animation: typing 6s steps(40, end) infinite;
+}
+
+
+@media (max-width: 640px) {
+  .animate-typing {
+    white-space: normal;   
+    text-align: center;
+  }
+}
